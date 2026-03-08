@@ -7,6 +7,10 @@ WIN_RULES = {
     "paper": "rock"
 }
 
+def get_computer_choice():
+    """Return a random choice for the computer."""
+    return random.choice(list(WIN_RULES.keys()))
+
 def determine_winner(player, computer):
     """
     Determine the winner of a round.
@@ -18,3 +22,15 @@ def determine_winner(player, computer):
         return "player"
     else:
         return "computer"
+    
+    
+def get_player_choice():
+    """Prompt the player for a valid choice."""
+    valid_choices = {
+        "r": "rock",
+        "p": "paper",
+        "s": "scissors",
+        "rock": "rock",
+        "paper": "paper",
+        "scissors": "scissors"
+    }
