@@ -22,6 +22,12 @@ def get_computer_choice():
     """Return a random choice for the computer."""
     return random.choice(list(WIN_RULES.keys()))
 
+def display_banner():
+    """Print the game banner."""
+    print("\n" + "=" * 50)
+    print("       🎮  ROCK  •  PAPER  •  SCISSORS  🎮")
+    print("=" * 50)
+    
 def determine_winner(player, computer):
     """
     Determine the winner of a round.
