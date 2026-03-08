@@ -22,7 +22,18 @@ def determine_winner(player, computer):
         return "player"
     else:
         return "computer"
-    
+
+def display_scores(scores):
+    """Print the current scoreboard."""
+    print(f"\n  📊  Scoreboard")
+    print(f"  {'─' * 30}")
+    print(f"  You     : {scores['player']} wins")
+    print(f"  Computer: {scores['computer']} wins")
+    print(f"  Ties    : {scores['ties']}")
+    total = scores['player'] + scores['computer'] + scores['ties']
+    print(f"  Rounds  : {total}")
+    print(f"  {'─' * 30}")
+
     
 def get_player_choice():
     """Prompt the player for a valid choice."""
@@ -34,3 +45,4 @@ def get_player_choice():
         "paper": "paper",
         "scissors": "scissors"
     }
+
